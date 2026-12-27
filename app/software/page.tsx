@@ -155,11 +155,11 @@ const applications = [
     description: "A decentralized EVM identity protocol for self-issuing ERC-721 identity tokens and building on-chain web of trust.",
     longDescription: "Decentralized Identity Tokens is a decentralized identity platform that lets users self-issue customizable ERC-721 identity tokens with metadata like social links, nationality, name and more. Users retain full identity control and can endorse other tokens on-chain, creating a scalable, transparent web of trust and reliable verification.",
     image: "/logos/dit.svg",
-    link: "https://identity-tokens-evm-frontend.vercel.app/",
+    link: "https://dit.stability.nexus",
     status: "Beta",
     categories: ["Social", "Token"],
     deployments: [
-      { chain: "ethereum-classic", status: "Beta", link: "https://identity-tokens-evm-frontend.vercel.app/" }
+      { chain: "ethereum-classic", status: "Beta", link: "https://dit.stability.nexus" }
     ]
   },
   {
